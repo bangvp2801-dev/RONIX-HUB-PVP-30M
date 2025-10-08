@@ -1,113 +1,58 @@
-_G.config = {
-    team = "Pirates", --? Pirates Marines
-    servertohop = "Singapore",
-    timetoskip = 80,
-    timetohop = 600,
-    autouselowgraphic = true,
-    autoQ = true,
-    random = true, --! random = false if u want to use custom
-    autoken = true,
-    enablev4 = true,
-    enablev3 = true,
-    blackscreen = true,
-    ignorefruits = {"Portal-Portal"--[[, "Buddha-Buddha", "Dragon-Dragon", "Kitsune-Kitsune", "Leopard-Leopard"]]},
-    safezone = {
-        HighestHealth = 65, -- % health
-        LowestHealth = 35, -- % health
+_G["RONIX Hub Auto Bounty V36"] = {
+    ["Avatar"] = "",
+    ["Farm Method"] = "Normal",
+    ["Select Team"] = "Pirate",
+    ["Discord Webhook"] = "",
+    ["Bypass Teleport"] = false,
+    ["Max Level Distance"] = 612,
+    ["Don't attack friends"] = true,
+    ["Don't attack player have cup"] = false,
+    ["Distance Attack Y"] = 6,
+    ["Chat After Kill"] = {
+        ["Active"] = true,
+        ["List Chat"] = {"i have a good gaming chair","No skill? Use Hoho hub","How to play this game","im new","your bad"},
     },
-    methodclicks = {
-        LowerHealthToM1 = 4000,
-        Delay = 0.25,
-        Melee = true,
-        Sword = true,
-        Gun = true,
+    ["Yourself"] = {
+        ["Invisible From Ken"] = false,
+        ["No Stun"] = false,
     },
-    custom = {
-        Melee = {
-            Enable = true,
-            Skills = {
-                Z = {
-                    Enable = true,
-                    Number = 3,
-                    HoldTime = 0.15151515,
-                },
-                X = {
-                    Enable = true,
-                    Number = 5,
-                    HoldTime = 0.15151515,
-                },
-                C = {
-                    Enable = true,
-                    Number = 4,
-                    HoldTime = 0.15151515,
-                },
-            },
-        },
-        Sword = {
-            Enable = true,
-            Skills = {
-                Z = {
-                    Enable = true,
-                    Number = 1,
-                    HoldTime = 0.15151515,
-                },
-                X = {
-                    Enable = true,
-                    Number = 2,
-                    HoldTime = 0.15151515,
-                },
-            },
-        },
-        ['Blox Fruit'] = {
-            Enable = true,
-            Skills = {
-                Z = {
-                    Enable = true,
-                    Number = 4,
-                    0.15151515,
-                },
-                X = {
-                    Enable = true,
-                    Number = 1,
-                    HoldTime = 0.15151515,
-                },
-                C = {
-                    Enable = true,
-                    Number = 4.5,
-                    HoldTime = 0.15151515,
-                },
-                V = {
-                    Enable = true,
-                    Number = 7,
-                    HoldTime = 0.15151515,
-                },
-                F = {
-                    Enable = true,
-                    Number = 8,
-                    HoldTime = 0.15151515,
-                },
-            },
-        },
-        Gun = {
-            Enable = true,
-            Skills = {
-                Z = {
-                    Enable = true,
-                    Number = 5,
-                    HoldTime = 0.15151515,
-                },
-                X = {
-                    Enable = true,
-                    Number = 1,
-                    HoldTime = 0.15151515,
-                },
-            },
-        },
-    },
-    webhook = {
+    ["SafeZone"] = {
         Enabled = true,
-        Url = "",
-    }
+        ["Health Left (%)"] = 40,
+        ["Wait Until Heal (%)"] = 80,
+    },
+    ["Time Control"] = {
+        ["Max Time Target Player"] = 120,
+    },
+    ["Abilities"] = {
+        ["Auto Click"] = true,
+        ["Melee"] = {
+            Z = {Enabled = true, Hold = 0.05, WaitNextSkill = 0.6},
+            X = {Enabled = true, Hold = 0.05, WaitNextSkill = 0.6},
+            C = {Enabled = true, Hold = 0.05, WaitNextSkill = 0.6},
+        },
+        ["Sword"] = {
+            Z = {Enabled = true, Hold = 0.05, WaitNextSkill = 0.6},
+            X = {Enabled = true, Hold = 0.05, WaitNextSkill = 0.6},
+        },
+        ["Gun"] = {
+            Z = {Enabled = true, Hold = 0.05, WaitNextSkill = 0.6},
+            X = {Enabled = true, Hold = 0.05, WaitNextSkill = 0.6},
+        },
+        ["Fruit"] = {
+            Z = {Enabled = true, Hold = 0.05, WaitNextSkill = 0.6},
+            X = {Enabled = true, Hold = 0.05, WaitNextSkill = 0.6},
+            C = {Enabled = true, Hold = 0.05, WaitNextSkill = 0.6},
+            V = {Enabled = false, Hold = 0.05, WaitNextSkill = 0.6},
+            F = {Enabled = true, Hold = 0.05, WaitNextSkill = 0.6},
+        },
+    },
+    ["Supper Fix Lag"] = true,
+    ["Auto Gacha & Store Fruit"] = true,
+    ["Use Portal Teleport"] = true,
+    ["Esp"] = true,
+    ["Fast Attack"] = false,
 }
 
+_G.loadCustomId = "e5f02409dae922162aaf94a7ea76b6e2"
 loadstring(game:HttpGet("https://raw.githubusercontent.com/bangvp2801-dev/RONIX-HUB-PVP/refs/heads/main/RONIXHUBPVP.lua"))()
