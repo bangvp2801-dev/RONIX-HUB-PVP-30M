@@ -4,12 +4,12 @@ _G.config = {
     timetoskip = 80,
     timetohop = 600,
     autouselowgraphic = true,
-    autoQ = false,
+    autoQ = true,
     random = true, --! random = false if u want to use custom
     autoken = true,
     enablev4 = true,
     enablev3 = true,
-    blackscreen = false,
+    blackscreen = true,
     ignorefruits = {"Portal-Portal"--[[, "Buddha-Buddha", "Dragon-Dragon", "Kitsune-Kitsune", "Leopard-Leopard"]]},
     safezone = {
         HighestHealth = 65, -- % health
@@ -19,8 +19,8 @@ _G.config = {
         LowerHealthToM1 = 4000,
         Delay = 0.25,
         Melee = true,
-        Sword = false,
-        Gun = false,
+        Sword = true,
+        Gun = true,
     },
     custom = {
         Melee = {
@@ -59,7 +59,7 @@ _G.config = {
             },
         },
         ['Blox Fruit'] = {
-            Enable = false,
+            Enable = true,
             Skills = {
                 Z = {
                     Enable = true,
