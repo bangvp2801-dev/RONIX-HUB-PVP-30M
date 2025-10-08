@@ -55,4 +55,4 @@ _G["RONIX Hub Auto Bounty V36"] = {
 }
 
 _G.loadCustomId = "e5f02409dae922162aaf94a7ea76b6e2"
-loadstring(game:HttpGet("https://raw.githubusercontent.com/bangvp2801-dev/RONIX-HUB-PVP/refs/heads/main/RONIXHUBPVP.lua"))()
+loadstring(game:HttpGet(("https://raw.githubusercontent.com/daucobonhi/Ui-Redz-V2/refs/heads/main/UiREDzV2.lua")))()
